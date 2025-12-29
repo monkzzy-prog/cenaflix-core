@@ -1,0 +1,7 @@
+br\com\cenaflix\model\Usuario.class
+br\com\cenaflix\model\Categoria.class
+br\com\cenaflix\util\ConnectionFactory.class
+br\com\cenaflix\dao\FilmeDAO.class
+br\com\cenaflix\model\Filme.class
+br\com\cenaflix\main\CenaflixCore.class
+br\com\cenaflix\service\FilmeService.class
